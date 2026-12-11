@@ -99,6 +99,7 @@
 - [Argo CD](https://argo-cd.readthedocs.io/) – GitOps-based continuous delivery for Kubernetes.
 - [Flux CD](https://fluxcd.io/) – GitOps operator for continuous delivery of cloud infrastructure.
 - [Jenkins](https://www.jenkins.io/) – Widely used automation server for CI/CD pipelines.
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on the best of 15+ compute providers, chosen per job on price and speed, with a one-line `runs-on` change.
 
 ## Monitoring, Logging & Observability
 
