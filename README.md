@@ -1,29 +1,30 @@
-# Awesome Cloud [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Cloud
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of cloud platforms, tools, SDKs, open-source projects, infrastructure services, observability stacks, DevOps utilities, and learning resources for building modern cloud applications.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [Major Cloud Providers](#major-cloud-providers)
-- [Cloud SDKs & CLIs](#cloud-sdks--clis)
-- [Compute & Serverless](#compute--serverless)
-- [Containers & Kubernetes](#containers--kubernetes)
-- [Databases & Storage](#databases--storage)
-- [Networking & CDNs](#networking--cdns)
-- [DevOps, CI/CD & Infrastructure as Code](#devops-cicd--infrastructure-as-code)
-- [Monitoring, Logging & Observability](#monitoring-logging--observability)
-- [Security, Identity & Compliance](#security-identity--compliance)
-- [Multi-Cloud & Hybrid Tools](#multi-cloud--hybrid-tools)
+- [Cloud SDKs & CLIs](#cloud-sdks-clis)
+- [Compute & Serverless](#compute-serverless)
+- [Containers & Kubernetes](#containers-kubernetes)
+- [Databases & Storage](#databases-storage)
+- [Networking & CDNs](#networking-cdns)
+- [DevOps, CI/CD & Infrastructure as Code](#devops-cicd-infrastructure-as-code)
+- [Monitoring, Logging & Observability](#monitoring-logging-observability)
+- [Security, Identity & Compliance](#security-identity-compliance)
+- [Multi-Cloud & Hybrid Tools](#multi-cloud-hybrid-tools)
 - [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
+
+> A curated list of cloud platforms, tools, SDKs, open-source projects, infrastructure services, observability stacks, DevOps utilities, and learning resources for building modern cloud applications.
 
 ## Major Cloud Providers
 
@@ -133,16 +134,19 @@
 ## Learning Resources
 
 ### Tutorials
+
 - [AWS Workshops](https://workshops.aws/) – Hands-on labs for AWS services.
 - [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) – Practical cloud training labs and certifications.
 - [Microsoft Learn for Azure](https://learn.microsoft.com/training/azure/) – Azure tutorials and certification paths.
 
 ### Guides
+
 - [Cloud Architecture Center (Google)](https://cloud.google.com/architecture) – Reference architectures and design patterns.
 - [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) – Best practices for secure and efficient workloads.
 - [Azure Architecture Center](https://learn.microsoft.com/azure/architecture/) – Cloud solution patterns and frameworks.
 
 ### Courses
+
 - *AWS Certified Solutions Architect* – Industry-standard training for AWS architecture.
 - *Google Professional Cloud Architect* – Certification for designing scalable GCP systems.
 - *Azure Administrator / Architect* – Courses for managing and designing Azure workloads.
@@ -163,4 +167,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
