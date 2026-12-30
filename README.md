@@ -120,6 +120,7 @@
 - [Okta](https://www.okta.com/) – Enterprise identity platform for SSO and lifecycle management.
 - [HashiCorp Vault](https://www.vaultproject.io/) – Secrets management and encryption solution.
 - [Cloudflare Zero Trust](https://www.cloudflare.com/zero-trust/) – Zero-trust security framework for modern workforces.
+- [trstctl](https://github.com/ctlplne/trstctl) – Issues short-lived SPIFFE identities to workloads after checking their attestation evidence.
 
 ## Multi-Cloud & Hybrid Tools
 
